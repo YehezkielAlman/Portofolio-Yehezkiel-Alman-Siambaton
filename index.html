@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yehezkiel Alman Siambayon — Portfolio</title>
+  <meta name="description" content="Portfolio Yehezkiel Alman Siambayon — Mahasiswa Teknik Informatika UMRAH. Web Developer, Game Developer & Security Enthusiast." />
+  <meta property="og:title" content="Yehezkiel Alman Siambayon — Portfolio" />
+  <meta property="og:description" content="Mahasiswa Teknik Informatika UMRAH. Passionate about Web, Game, and Security development." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursor-follower"></div>
+
+  <!-- Particles Background -->
+  <div class="particles" id="particles"></div>
+
+  <!-- NAV -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>YAS<span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+        <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+        <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+        <li><a href="#organisasi" class="nav-link" data-section="organisasi">Organisasi</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+      </ul>
+      <a href="https://github.com/YehezkielAlman" target="_blank" class="nav-cta">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M10.226 17.284c-2.965-.36-5.054-2.493-5.054-5.256 0-1.123.404-2.336 1.078-3.144-.292-.741-.247-2.314.09-2.965.898-.112 2.111.36 2.83 1.01.853-.269 1.752-.404 2.853-.404 1.1 0 1.999.135 2.807.382.696-.629 1.932-1.1 2.83-.988.315.606.36 2.179.067 2.942.72.854 1.101 2 1.101 3.167 0 2.763-2.089 4.852-5.098 5.234.763.494 1.28 1.572 1.28 2.807v2.336c0 .674.561 1.056 1.235.786 4.066-1.55 7.255-5.615 7.255-10.646C23.5 6.188 18.334 1 11.978 1 5.62 1 .5 6.188.5 12.545c0 4.986 3.167 9.12 7.435 10.669.606.225 1.19-.18 1.19-.786V20.63a2.9 2.9 0 0 1-1.078.224c-1.483 0-2.359-.808-2.987-2.313-.247-.607-.517-.966-1.034-1.033-.27-.023-.359-.135-.359-.27 0-.27.45-.471.898-.471.652 0 1.213.404 1.797 1.235.45.651.921.943 1.483.943.561 0 .92-.202 1.437-.719.382-.381.674-.718.944-.943"/></svg>
+        GitHub
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          Available for Projects
+        </div>
+        <h1 class="hero-title">
+          Hi, I'm
+          <span class="hero-name gradient-text">Yehezkiel<br/>Alman</span>
+        </h1>
+        <p class="hero-role">
+          <span class="role-prefix">I build</span>
+          <span class="type-text" id="type-text"></span>
+          <span class="type-cursor">|</span>
+        </p>
+        <p class="hero-bio">
+          Mahasiswa <strong>Teknik Informatika</strong> di Universitas Maritim Raja Ali Haji (UMRAH). 
+          Passionate about creating digital experiences — from web apps to games and security systems.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">
+            View My Work
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="#contact" class="btn btn-ghost">Let's Talk</a>
+        </div>
+        <div class="hero-socials">
+          <a href="https://github.com/YehezkielAlman" target="_blank" class="social-link" aria-label="GitHub">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M10.226 17.284c-2.965-.36-5.054-2.493-5.054-5.256 0-1.123.404-2.336 1.078-3.144-.292-.741-.247-2.314.09-2.965.898-.112 2.111.36 2.83 1.01.853-.269 1.752-.404 2.853-.404 1.1 0 1.999.135 2.807.382.696-.629 1.932-1.1 2.83-.988.315.606.36 2.179.067 2.942.72.854 1.101 2 1.101 3.167 0 2.763-2.089 4.852-5.098 5.234.763.494 1.28 1.572 1.28 2.807v2.336c0 .674.561 1.056 1.235.786 4.066-1.55 7.255-5.615 7.255-10.646C23.5 6.188 18.334 1 11.978 1 5.62 1 .5 6.188.5 12.545c0 4.986 3.167 9.12 7.435 10.669.606.225 1.19-.18 1.19-.786V20.63a2.9 2.9 0 0 1-1.078.224c-1.483 0-2.359-.808-2.987-2.313-.247-.607-.517-.966-1.034-1.033-.27-.023-.359-.135-.359-.27 0-.27.45-.471.898-.471.652 0 1.213.404 1.797 1.235.45.651.921.943 1.483.943.561 0 .92-.202 1.437-.719.382-.381.674-.718.944-.943"/></svg>
+          </a>
+          <a href="https://www.instagram.com/yehezkiel_a_s_m" target="_blank" class="social-link" aria-label="Instagram">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="profile-ring">
+          <div class="profile-ring-inner">
+            <img src="profile.jpg" alt="Yehezkiel Alman Siambayon" class="profile-img" />
+          </div>
+          <div class="ring ring-1"></div>
+          <div class="ring ring-2"></div>
+          <div class="ring ring-3"></div>
+        </div>
+        <div class="floating-card card-1">
+          <span class="card-icon">💻</span>
+          <span>Web Developer</span>
+        </div>
+        <div class="floating-card card-2">
+          <span class="card-icon">🎮</span>
+          <span>Game Dev</span>
+        </div>
+        <div class="floating-card card-3">
+          <span class="card-icon">🔐</span>
+          <span>Security</span>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+      <span>Scroll Down</span>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// 01</span>
+        <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p class="about-lead">
+            Saya adalah mahasiswa <strong>Teknik Informatika</strong> di Universitas Maritim Raja Ali Haji (UMRAH) yang memiliki passion besar dalam dunia teknologi dan pengembangan software.
+          </p>
+          <p>
+            Saya aktif membangun berbagai proyek mulai dari <em>website marketing</em>, <em>game development</em> dengan TypeScript, hingga implementasi <em>algoritma keamanan kriptografi</em> seperti Twofish.
+          </p>
+          <p>
+            Dengan 8 proyek di GitHub dan terus berkembang, saya selalu berusaha menciptakan solusi digital yang inovatif dan berdampak nyata bagi komunitas di sekitar saya.
+          </p>
+          <div class="about-stats">
+            <div class="stat-item">
+              <span class="stat-number" data-count="8">0</span>
+              <span class="stat-label">Repositories</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-number" data-count="3">0</span>
+              <span class="stat-label">Languages</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-number" data-count="2026">0</span>
+              <span class="stat-label">Active Since</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-info reveal">
+          <div class="info-card glass">
+            <h3>Personal Info</h3>
+            <ul class="info-list">
+              <li>
+                <span class="info-icon">🎓</span>
+                <div>
+                  <span class="info-label">University</span>
+                  <span class="info-value">UMRAH</span>
+                </div>
+              </li>
+              <li>
+                <span class="info-icon">📚</span>
+                <div>
+                  <span class="info-label">Major</span>
+                  <span class="info-value">Teknik Informatika</span>
+                </div>
+              </li>
+              <li>
+                <span class="info-icon">📍</span>
+                <div>
+                  <span class="info-label">Location</span>
+                  <span class="info-value">Indonesia</span>
+                </div>
+              </li>
+              <li>
+                <span class="info-icon">💼</span>
+                <div>
+                  <span class="info-label">Status</span>
+                  <span class="info-value available">Open to Work</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section section-alt" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// 02</span>
+        <h2 class="section-title">My <span class="gradient-text">Skills</span></h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-category reveal glass">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">🌐</span>
+            <h3>Web Development</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">HTML & CSS</span>
+                <span class="skill-pct">90%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">JavaScript</span>
+                <span class="skill-pct">80%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">TypeScript</span>
+                <span class="skill-pct">75%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="skill-category reveal glass">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">🎮</span>
+            <h3>Game Development</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">TypeScript / Game Logic</span>
+                <span class="skill-pct">75%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">Animation & Physics</span>
+                <span class="skill-pct">65%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="65"></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="skill-category reveal glass">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">🔐</span>
+            <h3>Security & Algorithms</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">Python</span>
+                <span class="skill-pct">70%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">Cryptography (Twofish)</span>
+                <span class="skill-pct">65%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="65"></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="skill-category reveal glass">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">🛠️</span>
+            <h3>Tools & Platforms</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">Git & GitHub</span>
+                <span class="skill-pct">85%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">Responsive Design</span>
+                <span class="skill-pct">80%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tech Pills -->
+      <div class="tech-pills reveal">
+        <span class="pill">HTML</span>
+        <span class="pill">CSS</span>
+        <span class="pill">JavaScript</span>
+        <span class="pill">TypeScript</span>
+        <span class="pill">Python</span>
+        <span class="pill">GitHub</span>
+        <span class="pill">Kriptografi</span>
+        <span class="pill">Game Dev</span>
+        <span class="pill">Responsive Web</span>
+        <span class="pill">Algoritma</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// 03</span>
+        <h2 class="section-title">My <span class="gradient-text">Projects</span></h2>
+        <p class="section-sub">A collection of work I've built and shipped on GitHub</p>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card reveal glass">
+          <div class="project-header">
+            <div class="project-icon" style="background: linear-gradient(135deg, #667eea, #764ba2)">🎮</div>
+            <div class="project-links">
+              <a href="https://github.com/YehezkielAlman/Projek-Alman-stickman-fight-game" target="_blank" class="project-link" aria-label="GitHub">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M10.226 17.284c-2.965-.36-5.054-2.493-5.054-5.256 0-1.123.404-2.336 1.078-3.144-.292-.741-.247-2.314.09-2.965.898-.112 2.111.36 2.83 1.01.853-.269 1.752-.404 2.853-.404 1.1 0 1.999.135 2.807.382.696-.629 1.932-1.1 2.83-.988.315.606.36 2.179.067 2.942.72.854 1.101 2 1.101 3.167 0 2.763-2.089 4.852-5.098 5.234.763.494 1.28 1.572 1.28 2.807v2.336c0 .674.561 1.056 1.235.786 4.066-1.55 7.255-5.615 7.255-10.646C23.5 6.188 18.334 1 11.978 1 5.62 1 .5 6.188.5 12.545c0 4.986 3.167 9.12 7.435 10.669.606.225 1.19-.18 1.19-.786V20.63a2.9 2.9 0 0 1-1.078.224c-1.483 0-2.359-.808-2.987-2.313-.247-.607-.517-.966-1.034-1.033-.27-.023-.359-.135-.359-.27 0-.27.45-.471.898-.471.652 0 1.213.404 1.797 1.235.45.651.921.943 1.483.943.561 0 .92-.202 1.437-.719.382-.381.674-.718.944-.943"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">Stickman Fight Game</h3>
+          <p class="project-desc">Game pertarungan stickman yang menampilkan gameplay aksi seru dengan animasi karakter yang dinamis dan sistem pertarungan interaktif.</p>
+          <div class="project-tags">
+            <span class="tag">TypeScript</span>
+            <span class="tag">Game Dev</span>
+            <span class="tag">Animation</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal glass">
+          <div class="project-header">
+            <div class="project-icon" style="background: linear-gradient(135deg, #f093fb, #f5576c)">☕</div>
+            <div class="project-links">
+              <a href="https://github.com/YehezkielAlman/Projek-Individu-Cafe-Sober-1" target="_blank" class="project-link" aria-label="GitHub">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M10.226 17.284c-2.965-.36-5.054-2.493-5.054-5.256 0-1.123.404-2.336 1.078-3.144-.292-.741-.247-2.314.09-2.965.898-.112 2.111.36 2.83 1.01.853-.269 1.752-.404 2.853-.404 1.1 0 1.999.135 2.807.382.696-.629 1.932-1.1 2.83-.988.315.606.36 2.179.067 2.942.72.854 1.101 2 1.101 3.167 0 2.763-2.089 4.852-5.098 5.234.763.494 1.28 1.572 1.28 2.807v2.336c0 .674.561 1.056 1.235.786 4.066-1.55 7.255-5.615 7.255-10.646C23.5 6.188 18.334 1 11.978 1 5.62 1 .5 6.188.5 12.545c0 4.986 3.167 9.12 7.435 10.669.606.225 1.19-.18 1.19-.786V20.63a2.9 2.9 0 0 1-1.078.224c-1.483 0-2.359-.808-2.987-2.313-.247-.607-.517-.966-1.034-1.033-.27-.023-.359-.135-.359-.27 0-.27.45-.471.898-.471.652 0 1.213.404 1.797 1.235.45.651.921.943 1.483.943.561 0 .92-.202 1.437-.719.382-.381.674-.718.944-.943"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">Cafe Sober Website</h3>
+          <p class="project-desc">Website marketing profesional untuk Cafe Sober — menampilkan menu, identitas brand, dan pengalaman pelanggan yang menarik.</p>
+          <div class="project-tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">Marketing</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal glass">
+          <div class="project-header">
+            <div class="project-icon" style="background: linear-gradient(135deg, #4facfe, #00f2fe)">🍜</div>
+            <div class="project-links">
+              <a href="https://github.com/YehezkielAlman/Projek-Insiatif-waroeng-searah" target="_blank" class="project-link" aria-label="GitHub">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M10.226 17.284c-2.965-.36-5.054-2.493-5.054-5.256 0-1.123.404-2.336 1.078-3.144-.292-.741-.247-2.314.09-2.965.898-.112 2.111.36 2.83 1.01.853-.269 1.752-.404 2.853-.404 1.1 0 1.999.135 2.807.382.696-.629 1.932-1.1 2.83-.988.315.606.36 2.179.067 2.942.72.854 1.101 2 1.101 3.167 0 2.763-2.089 4.852-5.098 5.234.763.494 1.28 1.572 1.28 2.807v2.336c0 .674.561 1.056 1.235.786 4.066-1.55 7.255-5.615 7.255-10.646C23.5 6.188 18.334 1 11.978 1 5.62 1 .5 6.188.5 12.545c0 4.986 3.167 9.12 7.435 10.669.606.225 1.19-.18 1.19-.786V20.63a2.9 2.9 0 0 1-1.078.224c-1.483 0-2.359-.808-2.987-2.313-.247-.607-.517-.966-1.034-1.033-.27-.023-.359-.135-.359-.27 0-.27.45-.471.898-.471.652 0 1.213.404 1.797 1.235.45.651.921.943 1.483.943.561 0 .92-.202 1.437-.719.382-.381.674-.718.944-.943"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">Waroeng Searah</h3>
+          <p class="project-desc">Platform digital untuk memasarkan Waroeng Searah — inisiatif pengembangan bisnis kuliner lokal dengan tampilan modern.</p>
+          <div class="project-tags">
+            <span class="tag">TypeScript</span>
+            <span class="tag">Business</span>
+            <span class="tag">UI/UX</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal glass">
+          <div class="project-header">
+            <div class="project-icon" style="background: linear-gradient(135deg, #43e97b, #38f9d7)">☕</div>
+            <div class="project-links">
+              <a href="https://github.com/YehezkielAlman/projek-Kopi-Way-1" target="_blank" class="project-link" aria-label="GitHub">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M10.226 17.284c-2.965-.36-5.054-2.493-5.054-5.256 0-1.123.404-2.336 1.078-3.144-.292-.741-.247-2.314.09-2.965.898-.112 2.111.36 2.83 1.01.853-.269 1.752-.404 2.853-.404 1.1 0 1.999.135 2.807.382.696-.629 1.932-1.1 2.83-.988.315.606.36 2.179.067 2.942.72.854 1.101 2 1.101 3.167 0 2.763-2.089 4.852-5.098 5.234.763.494 1.28 1.572 1.28 2.807v2.336c0 .674.561 1.056 1.235.786 4.066-1.55 7.255-5.615 7.255-10.646C23.5 6.188 18.334 1 11.978 1 5.62 1 .5 6.188.5 12.545c0 4.986 3.167 9.12 7.435 10.669.606.225 1.19-.18 1.19-.786V20.63a2.9 2.9 0 0 1-1.078.224c-1.483 0-2.359-.808-2.987-2.313-.247-.607-.517-.966-1.034-1.033-.27-.023-.359-.135-.359-.27 0-.27.45-.471.898-.471.652 0 1.213.404 1.797 1.235.45.651.921.943 1.483.943.561 0 .92-.202 1.437-.719.382-.381.674-.718.944-.943"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">Kopi Way</h3>
+          <p class="project-desc">Website identitas brand untuk Kopi Way — menghadirkan citra kopi lokal dengan desain elegan dan informatif.</p>
+          <div class="project-tags">
+            <span class="tag">HTML</span>
+            <span class="tag">Branding</span>
+            <span class="tag">Web Design</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal glass">
+          <div class="project-header">
+            <div class="project-icon" style="background: linear-gradient(135deg, #fa709a, #fee140)">🔐</div>
+            <div class="project-links">
+              <a href="https://github.com/YehezkielAlman/Projek-Sistem-Keamanan" target="_blank" class="project-link" aria-label="GitHub">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M10.226 17.284c-2.965-.36-5.054-2.493-5.054-5.256 0-1.123.404-2.336 1.078-3.144-.292-.741-.247-2.314.09-2.965.898-.112 2.111.36 2.83 1.01.853-.269 1.752-.404 2.853-.404 1.1 0 1.999.135 2.807.382.696-.629 1.932-1.1 2.83-.988.315.606.36 2.179.067 2.942.72.854 1.101 2 1.101 3.167 0 2.763-2.089 4.852-5.098 5.234.763.494 1.28 1.572 1.28 2.807v2.336c0 .674.561 1.056 1.235.786 4.066-1.55 7.255-5.615 7.255-10.646C23.5 6.188 18.334 1 11.978 1 5.62 1 .5 6.188.5 12.545c0 4.986 3.167 9.12 7.435 10.669.606.225 1.19-.18 1.19-.786V20.63a2.9 2.9 0 0 1-1.078.224c-1.483 0-2.359-.808-2.987-2.313-.247-.607-.517-.966-1.034-1.033-.27-.023-.359-.135-.359-.27 0-.27.45-.471.898-.471.652 0 1.213.404 1.797 1.235.45.651.921.943 1.483.943.561 0 .92-.202 1.437-.719.382-.381.674-.718.944-.943"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">Sistem Keamanan</h3>
+          <p class="project-desc">Implementasi algoritma enkripsi Twofish dalam Python — proyek kriptografi untuk keamanan data dengan teknik enkripsi tingkat lanjut.</p>
+          <div class="project-tags">
+            <span class="tag">Python</span>
+            <span class="tag">Kriptografi</span>
+            <span class="tag">Security</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal glass">
+          <div class="project-header">
+            <div class="project-icon" style="background: linear-gradient(135deg, #a18cd1, #fbc2eb)">🤖</div>
+            <div class="project-links">
+              <a href="https://github.com/YehezkielAlman/Projek-Webside-Robotika-Umrah-" target="_blank" class="project-link" aria-label="GitHub">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M10.226 17.284c-2.965-.36-5.054-2.493-5.054-5.256 0-1.123.404-2.336 1.078-3.144-.292-.741-.247-2.314.09-2.965.898-.112 2.111.36 2.83 1.01.853-.269 1.752-.404 2.853-.404 1.1 0 1.999.135 2.807.382.696-.629 1.932-1.1 2.83-.988.315.606.36 2.179.067 2.942.72.854 1.101 2 1.101 3.167 0 2.763-2.089 4.852-5.098 5.234.763.494 1.28 1.572 1.28 2.807v2.336c0 .674.561 1.056 1.235.786 4.066-1.55 7.255-5.615 7.255-10.646C23.5 6.188 18.334 1 11.978 1 5.62 1 .5 6.188.5 12.545c0 4.986 3.167 9.12 7.435 10.669.606.225 1.19-.18 1.19-.786V20.63a2.9 2.9 0 0 1-1.078.224c-1.483 0-2.359-.808-2.987-2.313-.247-.607-.517-.966-1.034-1.033-.27-.023-.359-.135-.359-.27 0-.27.45-.471.898-.471.652 0 1.213.404 1.797 1.235.45.651.921.943 1.483.943.561 0 .92-.202 1.437-.719.382-.381.674-.718.944-.943"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">Robotika UMRAH</h3>
+          <p class="project-desc">Website resmi untuk komunitas Robotika UMRAH — menampilkan identitas, kegiatan, dan pencapaian klub robotika universitas.</p>
+          <div class="project-tags">
+            <span class="tag">HTML</span>
+            <span class="tag">Community</span>
+            <span class="tag">Robotics</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal glass">
+          <div class="project-header">
+            <div class="project-icon" style="background: linear-gradient(135deg, #30cfd0, #667eea)">📡</div>
+            <div class="project-links">
+              <a href="https://github.com/YehezkielAlman/Projek-alman-motionsense" target="_blank" class="project-link" aria-label="GitHub">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M10.226 17.284c-2.965-.36-5.054-2.493-5.054-5.256 0-1.123.404-2.336 1.078-3.144-.292-.741-.247-2.314.09-2.965.898-.112 2.111.36 2.83 1.01.853-.269 1.752-.404 2.853-.404 1.1 0 1.999.135 2.807.382.696-.629 1.932-1.1 2.83-.988.315.606.36 2.179.067 2.942.72.854 1.101 2 1.101 3.167 0 2.763-2.089 4.852-5.098 5.234.763.494 1.28 1.572 1.28 2.807v2.336c0 .674.561 1.056 1.235.786 4.066-1.55 7.255-5.615 7.255-10.646C23.5 6.188 18.334 1 11.978 1 5.62 1 .5 6.188.5 12.545c0 4.986 3.167 9.12 7.435 10.669.606.225 1.19-.18 1.19-.786V20.63a2.9 2.9 0 0 1-1.078.224c-1.483 0-2.359-.808-2.987-2.313-.247-.607-.517-.966-1.034-1.033-.27-.023-.359-.135-.359-.27 0-.27.45-.471.898-.471.652 0 1.213.404 1.797 1.235.45.651.921.943 1.483.943.561 0 .92-.202 1.437-.719.382-.381.674-.718.944-.943"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">MotionSense</h3>
+          <p class="project-desc">Proyek deteksi dan analisis pergerakan — eksplorasi teknologi sensor dan motion tracking untuk aplikasi interaktif.</p>
+          <div class="project-tags">
+            <span class="tag">Motion</span>
+            <span class="tag">Sensor</span>
+            <span class="tag">Interactive</span>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="projects-cta reveal">
+        <a href="https://github.com/YehezkielAlman" target="_blank" class="btn btn-primary">
+          View All on GitHub
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ORGANISASI -->
+  <section class="section" id="organisasi">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// 04</span>
+        <h2 class="section-title">Pengalaman <span class="gradient-text">Organisasi</span></h2>
+        <p class="section-sub">Aktif berkontribusi dalam organisasi kemahasiswaan di UMRAH</p>
+      </div>
+      <div class="org-timeline">
+
+        <!-- HMTI -->
+        <div class="org-card reveal glass">
+          <div class="org-card-left">
+            <div class="org-icon-wrap" style="background: linear-gradient(135deg, #6c63ff, #a78bfa)">
+              <span class="org-icon">🏛️</span>
+            </div>
+            <div class="org-timeline-line"></div>
+          </div>
+          <div class="org-card-body">
+            <div class="org-header">
+              <div>
+                <h3 class="org-name">HMTI</h3>
+                <p class="org-fullname">Himpunan Mahasiswa Teknik Informatika</p>
+                <span class="org-year">📅 2024 — 2025</span>
+              </div>
+              <span class="org-badge kwu-badge">Aktif</span>
+            </div>
+            <div class="org-role-wrap">
+              <span class="org-role-icon">💼</span>
+              <div>
+                <span class="org-role-label">Posisi</span>
+                <span class="org-role-name">Anggota — Divisi Kewirausahaan (KWU)</span>
+              </div>
+            </div>
+            <p class="org-desc">
+              Berkontribusi dalam divisi Kewirausahaan HMTI untuk mengembangkan jiwa entrepreneurship mahasiswa Teknik Informatika. Terlibat dalam perencanaan, pelaksanaan kegiatan kewirausahaan, serta membangun ekosistem bisnis di lingkungan kampus.
+            </p>
+            <div class="org-tags">
+              <span class="org-tag">Kewirausahaan</span>
+              <span class="org-tag">Entrepreneurship</span>
+              <span class="org-tag">Event Planning</span>
+              <span class="org-tag">HMTI UMRAH</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- ROBOTIKA UMRAH -->
+        <div class="org-card reveal glass">
+          <div class="org-card-left">
+            <div class="org-icon-wrap" style="background: linear-gradient(135deg, #38bdf8, #0ea5e9)">
+              <span class="org-icon">🤖</span>
+            </div>
+            <div class="org-timeline-line"></div>
+          </div>
+          <div class="org-card-body">
+            <div class="org-header">
+              <div>
+                <h3 class="org-name">Robotika UMRAH</h3>
+                <p class="org-fullname">Unit Kegiatan Mahasiswa Robotika UMRAH</p>
+                <span class="org-year">📅 2025 — 2026</span>
+              </div>
+              <span class="org-badge asv-badge">Aktif</span>
+            </div>
+            <div class="org-role-wrap">
+              <span class="org-role-icon">🚢</span>
+              <div>
+                <span class="org-role-label">Posisi</span>
+                <span class="org-role-name">Anggota — Divisi Autonomous Surface Vessel (ASV)</span>
+              </div>
+            </div>
+            <p class="org-desc">
+              Tergabung dalam divisi Autonomous Surface Vessel (ASV) Robotika UMRAH — berfokus pada pengembangan kapal permukaan otonom yang mampu bernavigasi dan menjalankan misi secara mandiri. Berkontribusi pada integrasi sistem navigasi, pemrograman, dan pengujian lapangan.
+            </p>
+            <div class="org-tags">
+              <span class="org-tag">Robotika</span>
+              <span class="org-tag">Autonomous</span>
+              <span class="org-tag">ASV</span>
+              <span class="org-tag">Navigation</span>
+              <span class="org-tag">Embedded System</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section section-alt" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">// 05</span>
+        <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+        <p class="section-sub">Punya ide proyek? Mari berkolaborasi dan ciptakan sesuatu yang luar biasa!</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <div class="contact-card glass">
+            <h3>Hubungi Saya</h3>
+            <p>Saya selalu terbuka untuk peluang baru, kolaborasi, atau sekadar berbincang soal teknologi!</p>
+            <div class="contact-links">
+              <a href="https://github.com/YehezkielAlman" target="_blank" class="contact-item">
+                <div class="contact-item-icon github-bg">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M10.226 17.284c-2.965-.36-5.054-2.493-5.054-5.256 0-1.123.404-2.336 1.078-3.144-.292-.741-.247-2.314.09-2.965.898-.112 2.111.36 2.83 1.01.853-.269 1.752-.404 2.853-.404 1.1 0 1.999.135 2.807.382.696-.629 1.932-1.1 2.83-.988.315.606.36 2.179.067 2.942.72.854 1.101 2 1.101 3.167 0 2.763-2.089 4.852-5.098 5.234.763.494 1.28 1.572 1.28 2.807v2.336c0 .674.561 1.056 1.235.786 4.066-1.55 7.255-5.615 7.255-10.646C23.5 6.188 18.334 1 11.978 1 5.62 1 .5 6.188.5 12.545c0 4.986 3.167 9.12 7.435 10.669.606.225 1.19-.18 1.19-.786V20.63a2.9 2.9 0 0 1-1.078.224c-1.483 0-2.359-.808-2.987-2.313-.247-.607-.517-.966-1.034-1.033-.27-.023-.359-.135-.359-.27 0-.27.45-.471.898-.471.652 0 1.213.404 1.797 1.235.45.651.921.943 1.483.943.561 0 .92-.202 1.437-.719.382-.381.674-.718.944-.943"/></svg>
+                </div>
+                <div>
+                  <span class="contact-item-label">GitHub</span>
+                  <span class="contact-item-value">@YehezkielAlman</span>
+                </div>
+                <svg class="contact-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+              <a href="https://www.instagram.com/yehezkiel_a_s_m" target="_blank" class="contact-item">
+                <div class="contact-item-icon instagram-bg">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                </div>
+                <div>
+                  <span class="contact-item-label">Instagram</span>
+                  <span class="contact-item-value">@yehezkiel_a_s_m</span>
+                </div>
+                <svg class="contact-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form-wrap reveal">
+          <form class="contact-form glass" id="contact-form">
+            <h3>Send a Message</h3>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" placeholder="Your name" required />
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="your@email.com" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
+              Send Message
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+            </button>
+            <p class="form-note" id="form-status"></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-logo">
+          <span class="logo-bracket">&lt;</span>YAS<span class="logo-bracket">/&gt;</span>
+        </div>
+        <p class="footer-text">
+          Yehezkiel Alman Siambayon · Teknik Informatika UMRAH
+        </p>
+        <p class="footer-copy">© 2026 · Built with ❤️ and lots of ☕</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
